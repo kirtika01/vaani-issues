@@ -1,0 +1,20 @@
+name: Vaani crashed
+description: Paste what `vaani report` printed. It contains nothing you said.
+labels: ["crash-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Run `vaani report --json > vaani-report.json` and paste it below. It has no
+        audio and no transcripts — only where the code broke and what machine it was on.
+  - type: textarea
+    id: report
+    attributes:
+      label: The report
+      render: json
+    validations: { required: true }
+  - type: textarea
+    id: doing
+    attributes:
+      label: What were you doing when it happened?
+    validations: { required: true }

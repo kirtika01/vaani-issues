@@ -1,0 +1,32 @@
+name: Something is wrong
+description: Speech, replies, the panel, installation
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you said, and what Vaani did instead.
+    validations: { required: true }
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options: ["macOS", "Windows", "Linux"]
+    validations: { required: true }
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language you spoke
+      options: ["English", "Hindi / Hinglish", "Both"]
+  - type: textarea
+    id: log
+    attributes:
+      label: Log tail
+      description: The last lines of the log. It never contains what you said.
+      render: shell
+  - type: textarea
+    id: environment
+    attributes:
+      label: Your setup
+      description: Filled in by the panel's "Report a problem" button (versions, platform, engines). Nothing you said.
+      render: text
