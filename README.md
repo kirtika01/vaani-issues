@@ -12,4 +12,11 @@ agent and hear it answer, in English and Hindi.
 The forms never ask for what you said, and a report is sent only when you submit it.
 Please don't paste anything you said, or anything private, into a public issue.
 
+## Which form to use
+
+| Form | Use it when |
+| --- | --- |
+| **Something is wrong** | Speech, replies, the panel or installation isn't working as expected. |
+| **Vaani crashed** | Vaani stopped working. Paste what `vaani report` printed; it contains nothing you said. |
+
 This repository holds issues only. Vaani's code is not here.
